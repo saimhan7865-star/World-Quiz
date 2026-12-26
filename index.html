@@ -3,7 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Country capital Quiz</title>
+
+  <title>World Country Quiz – Capitals, Flags & Geography Game</title>
+
+<meta name="description" content="Play World Country Quiz online for free! Test your knowledge of country capitals, world flags and geography with easy and hard quiz modes.">
+
+<meta name="keywords" content="world country quiz, country capitals quiz, flag quiz, geography quiz, capital cities quiz, online geography game">
+
+<meta name="author" content="Saim">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://saimhan7865-star.github.io/World-Quiz/">
+
+<meta property="og:title" content="World Country Quiz – Capitals & Flags">
+<meta property="og:description" content="Test your knowledge of world capitals and country flags with this free online geography quiz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saimhan7865-star.github.io/World-Quiz/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07111f">
 
 <style>
 *{box-sizing:border-box;}
@@ -14,13 +34,34 @@ body{
   color:white;
   background:url("https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1400&q=80");
   background-size:cover;
-  overflow:hidden;
+ overflow-x:hidden;
+overflow-y:auto; 
+}
+
+.intro {
+  max-width: 600px;
+  margin: 15px auto;
+  padding: 0 15px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.6;
+  color: white;
+}  
+
+.seo-content {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 15px;
+  color: white;
+  text-align: center;
+  line-height: 1.6;
 }
 
 .overlay{
   background:rgba(0,0,0,0.88);
   width:100vw;
-  height:100vh;
+  min-height:100vh;
+  height:auto;
   display:flex;
   justify-content:center;
   align-items:center;
@@ -94,6 +135,13 @@ button{
   z-index:999;
 }
 .center{text-align:center;}
+.intro{
+  color:#cbd5e1;
+  font-size:15px;
+  line-height:1.7;
+  max-width:450px;
+  margin:15px auto 25px;
+}
 </style>
 </head>
 
@@ -108,14 +156,41 @@ button{
 
 <!-- LOBBY -->
 <div id="lobby" class="center">
-  <h1>🎮 World country quiz</h1>
-  <h3>Created by Saim 👑</h3>
+  <h1>🌍 World Country Quiz</h1>
+  <h3>Explore Countries, Capitals and World Flags</h3>
 <h2>🏆 High Score: <span id="homeHighScore">0</span></h2>
+<p class="intro">
+  Welcome to World Country Quiz! Test your geography knowledge
+  with country capitals, national flags and fun questions.
+  Choose your difficulty and challenge yourself.
+</p>
+  <p class="intro">
+  Test your knowledge with our World Country Quiz!
+  Learn countries, capitals and flags through fun and
+  interactive geography challenges.
+</p>
+  
   <p>Select Mode</p>
 
   <button class="btn" onclick="start('easy')">EASY</button>
   <button class="btn" onclick="start('hard')">HARD</button>
   <button class="btn" onclick="start('flag')">FLAG QUIZ</button>
+
+  <section class="seo-content">
+  <h2>About World Country Quiz</h2>
+  <p>
+    World Country Quiz is a fun geography game where
+    you can learn country names, capitals and flags.
+    Improve your geography knowledge by playing
+    different quiz modes.
+  </p>
+
+  <h2>Quiz Modes</h2>
+  <p>
+    Choose Easy Mode, Hard Mode or Flag Quiz to test
+    your knowledge of countries around the world.
+  </p>
+</section>  
 </div>
 
 <!-- GAME -->
@@ -507,7 +582,7 @@ function showQ(){
   // FLAG MODE
   if(mode === "flag"){
     document.getElementById("q").innerHTML =
-      `<img src="${q.img}" style="width:100%;max-height:180px;border-radius:10px;margin-bottom:10px;">
+     `<img src="${q.img}" alt="Identify the national flag of a country" loading="lazy" style="width:100%;max-height:180px;border-radius:10px;margin-bottom:10px;">
        <div>❓ ${q.q}</div>`;
   }
   else{
