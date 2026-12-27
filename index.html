@@ -309,6 +309,67 @@ button{
   }
 }
 
+  
+.message-section {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 20px;
+  background: rgba(10, 25, 50, 0.88);
+  border: 1px solid rgba(0, 200, 255, 0.4);
+  box-shadow: 0 0 25px rgba(0, 180, 255, 0.15);
+}
+
+.message-section h2 {
+  color: #00d9ff;
+  font-size: 28px;
+}
+
+.message-section p {
+  color: #ddd;
+  margin-bottom: 22px;
+}
+
+.message-section input,
+.message-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin: 9px 0;
+  border-radius: 10px;
+  border: 1px solid #267b9b;
+  background: #101d32;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.message-section input:focus,
+.message-section textarea:focus {
+  border-color: #00d9ff;
+}
+
+.message-section button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #007bff, #00d9ff);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.message-section button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 217, 255, 0.35);
+}
+
+
 </style>
 </head>
 
@@ -421,6 +482,35 @@ button{
   </div>
 
 </section>
+
+  
+<!-- CONTACT MESSAGE FORM -->
+<section class="message-section" id="message">
+  <h2>💬 Send Us a Message</h2>
+  <p>Have a question or suggestion? We'd love to hear from you!</p>
+
+  <form action="https://formsubmit.co/saimhan7865@gmail.com"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="New Message - World Country Quiz">
+
+    <input type="hidden" name="_template" value="table">
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <input type="email" name="email"
+           placeholder="Your Email Address" required>
+
+    <textarea name="message"
+              placeholder="Write your message here..."
+              rows="5" required></textarea>
+
+    <button type="submit">Send Message 🚀</button>
+  </form>
+</section>
+
 
 <!-- PREMIUM FOOTER -->
 
