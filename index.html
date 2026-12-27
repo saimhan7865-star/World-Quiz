@@ -164,6 +164,151 @@ button{
 #lobby {
     background: transparent;
 }
+
+/* ===== PREMIUM ABOUT & CONTACT SECTION ===== */
+
+.info-section {
+  width: 100%;
+  max-width: 1000px;
+  margin: 55px auto 25px;
+  padding: 25px 18px;
+  color: #fff;
+}
+
+.info-heading {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg,#38bdf8,#22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.info-subtitle {
+  text-align: center;
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 22px;
+}
+
+.info-card {
+  background: rgba(15,23,42,0.88);
+  border: 1px solid rgba(56,189,248,0.35);
+  border-radius: 20px;
+  padding: 28px 23px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  transition: transform .3s ease, border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-7px);
+  border-color: #22c55e;
+  box-shadow: 0 12px 35px rgba(34,197,94,0.18);
+}
+
+.info-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.info-card h3 {
+  color: #38bdf8;
+  font-size: 22px;
+  margin: 8px 0 14px;
+}
+
+.info-card p {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 17px;
+  background: linear-gradient(100deg,#0284c7,#16a34a);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+  transition: .3s;
+}
+
+.contact-email:hover {
+  transform: scale(1.04);
+  box-shadow: 0 5px 20px rgba(34,197,94,.3);
+}
+
+.premium-footer {
+  width: 100%;
+  margin-top: 35px;
+  padding: 25px 15px;
+  text-align: center;
+  background: rgba(2,6,23,.95);
+  border-top: 1px solid rgba(56,189,248,.3);
+  border-radius: 18px 18px 0 0;
+}
+
+.footer-brand {
+  font-size: 22px;
+  font-weight: 800;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 18px 0;
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.footer-links a:hover {
+  color: #22c55e;
+}
+
+.footer-copy {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+@media(max-width:650px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-heading {
+    font-size: 25px;
+  }
+
+  .info-card {
+    padding: 23px 18px;
+  }
+
+  .info-section {
+    padding: 20px 12px;
+  }
+}
+
 </style>
 </head>
 
@@ -217,6 +362,90 @@ button{
   </p>
 </section>  
 </div>
+
+  
+<!-- PREMIUM ABOUT & CONTACT -->
+
+<section class="info-section" id="about-section">
+
+  <h2 class="info-heading">
+    About World Country Quiz
+  </h2>
+
+  <p class="info-subtitle">
+    Discover the world, explore countries and challenge
+    your geography knowledge with an exciting quiz experience.
+  </p>
+
+  <div class="info-grid">
+
+    <div class="info-card">
+      <div class="info-icon">🌍</div>
+      <h3>About Us</h3>
+
+      <p>
+        Welcome to World Country Quiz, a free online
+        geography quiz platform designed to make learning
+        about the world fun and interactive.
+        
+        Explore country capitals, recognize national flags
+        and challenge yourself with exciting questions.
+        Whether you are a beginner or a geography enthusiast,
+        our quiz offers an enjoyable learning experience.
+      </p>
+    </div>
+
+    <div class="info-card">
+      <div class="info-icon">✉️</div>
+      <h3>Contact Us</h3>
+
+      <p>
+        Have a question, suggestion or feedback?
+        We would love to hear from you.
+
+        Contact us by email for website feedback,
+        suggestions, corrections or general enquiries.
+        Your feedback helps us improve World Country Quiz.
+      </p>
+
+      <a class="contact-email"
+         href="mailto:saimhan7865@gmail.com?subject=World%20Country%20Quiz%20Enquiry">
+        ✉ Contact Us
+      </a>
+
+      <p>
+        saimhan7865@gmail.com
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PREMIUM FOOTER -->
+
+<footer class="premium-footer">
+
+  <div class="footer-brand">
+    🌍 World Country Quiz
+  </div>
+
+  <p class="info-subtitle">
+    Learn Geography. Explore the World. Test Your Knowledge.
+  </p>
+
+  <div class="footer-links">
+    <a href="#lobby">Home</a>
+    <a href="#about-section">About Us</a>
+    <a href="mailto:saimhan7865@gmail.com">Contact Us</a>
+  </div>
+
+  <div class="footer-copy">
+    © 2026 World Country Quiz. All Rights Reserved.
+  </div>
+
+</footer>
+
 
 <!-- GAME -->
 <div id="game" style="display:none; width:100%;">
